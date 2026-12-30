@@ -1,4 +1,4 @@
-FROM python:3.8.17-slim-bullseye
+FROM python:3.13.6-slim-bullseye
 
 WORKDIR /root/IoTuring
 
